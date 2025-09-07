@@ -1,0 +1,11 @@
+Code
+32
+Begin
+Var Id1 .
+Begin
+Mark Id1
+Scribe Id1 ;
+:&
+End
+.
+End

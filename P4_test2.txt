@@ -1,0 +1,7 @@
+Code
+5
+Begin
+Var Id1 .
+See 10 ;
+.
+End
